@@ -17,6 +17,9 @@ export default defineConfig({
 			}),
 		],
 		env: {
+			SESSION: bindings.kv({
+        		id: "d6b76a352a6643c59f292c5838c95917",
+      		}),
 			DB: bindings.d1({
 				name: "reinzem-emdash-beta",
 			}),
